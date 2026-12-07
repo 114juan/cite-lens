@@ -1,0 +1,82 @@
+"""cite-lens: Verifiable quote auditing, transcript timestamp alignment, and strict extraction."""
+
+from cite_lens.chain import (
+    ChainTier,
+    FallbackChain,
+    MediaError,
+    ModelError,
+    ModelUnavailableError,
+    StructuredGenerator,
+    classify_media_error,
+)
+from cite_lens.extraction import (
+    DEFAULT_SOCIAL_SCHEMA,
+    ExtractionAudit,
+    audit_extraction,
+    build_strict_schema,
+    build_zero_hallucination_prompt,
+    has_incomplete_collaborators,
+    is_ui_overflow,
+    normalize_handle,
+    parse_metric_number,
+    reconcile_collaborators,
+    truncate_clean,
+    validate_against_schema,
+)
+from cite_lens.quotes import (
+    QuoteAuditResult,
+    audit_quotes,
+    fold_accents,
+    normalize_quote,
+    normalize_soft,
+    split_fragments,
+    verify_quote,
+)
+from cite_lens.timestamps import (
+    Segment,
+    TimestampMatch,
+    align_quote,
+    align_quote_span,
+    join_segment_groups,
+    parse_transcript_segments,
+    segments_from_records,
+)
+
+__version__ = "0.1.0"
+
+__all__ = [
+    "__version__",
+    "ChainTier",
+    "DEFAULT_SOCIAL_SCHEMA",
+    "ExtractionAudit",
+    "FallbackChain",
+    "MediaError",
+    "ModelError",
+    "ModelUnavailableError",
+    "QuoteAuditResult",
+    "Segment",
+    "StructuredGenerator",
+    "TimestampMatch",
+    "align_quote",
+    "align_quote_span",
+    "audit_extraction",
+    "audit_quotes",
+    "build_strict_schema",
+    "build_zero_hallucination_prompt",
+    "classify_media_error",
+    "fold_accents",
+    "has_incomplete_collaborators",
+    "is_ui_overflow",
+    "join_segment_groups",
+    "normalize_handle",
+    "normalize_quote",
+    "normalize_soft",
+    "parse_metric_number",
+    "parse_transcript_segments",
+    "reconcile_collaborators",
+    "segments_from_records",
+    "split_fragments",
+    "truncate_clean",
+    "validate_against_schema",
+    "verify_quote",
+]
