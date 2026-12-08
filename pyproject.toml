@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "cite-lens"
 version = "0.1.0"
-description = "Verifiable quote auditing, multi-tier transcript timestamp alignment, and zero-hallucination structured extraction for LLM and RAG pipelines."
+description = "Zero-dependency Python library to verify LLM quotes against source text, align transcript timestamps, and validate JSON extraction."
 readme = "README.md"
 license = { file = "LICENSE" }
 requires-python = ">=3.10"
